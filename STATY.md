@@ -27,9 +27,9 @@ Right-click on the folder `staty` and select `New Terminal at Folder`. Then, cop
 **Note:** This step is necessary because STATY is a Python application, and macOS requires permission to run downloaded applications.
 
 **3. Start the App:**  
-a) Double-click `run_staty.exe` to open the terminal.
-b) Once the terminal finishes loading, close it. 
-c) Double-click `run_staty.exe` a second time. The app will open in your default web browser, though it may take a moment to load.
+a) Double-click `run_staty.exe` to open the terminal.  
+b) Once the terminal finishes loading, close it.   
+c) Double-click `run_staty.exe` a second time. The app will open in your default web browser, though it may take a moment to load.  
 
 Future use: You only need to do the steps a) and b) on your very first launch. After that, just double-click `run_staty.exe` once to start the app.
 
